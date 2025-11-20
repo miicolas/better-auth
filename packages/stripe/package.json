@@ -37,6 +37,11 @@
       "dev-source": "./src/client.ts",
       "types": "./dist/client.d.mts",
       "default": "./dist/client.mjs"
+    },
+    "./modular": {
+      "dev-source": "./src/modular.ts",
+      "types": "./dist/modular.d.mts",
+      "default": "./dist/modular.mjs"
     }
   },
   "typesVersions": {
@@ -46,6 +51,9 @@
       ],
       "client": [
         "./dist/client.d.mts"
+      ],
+      "modular": [
+        "./dist/modular.d.mts"
       ]
     }
   },
